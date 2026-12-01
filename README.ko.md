@@ -81,6 +81,9 @@ dist/
 
 ## 업데이트 내역
 
+### 2026-12-01: Team·Enterprise의 새 버전 프로젝트 (0.4.4)
+- Team·Enterprise 플랜에서 새 버전의 프로젝트가 공개 베타라는 내용을 반영했습니다. 조직 소유자가 조직 설정 > 프로젝트에서 켜고, Team 플랜은 소유자가 "Keep disabled"를 고르지 않으면 2026년 12월 9일부터 기본으로 켜지기 시작하며, Enterprise는 소유자가 켜기 전까지 꺼져 있습니다.
+
 ### 2026-11-26: 디렉터리에 맞춰 라이선스 파일 이름 변경 (0.4.3)
 - 라이선스 파일 이름이 `LICENSE-CC-BY-4.0.txt`, `NOTICE.txt`로 바뀌었습니다(전에는 `LICENSE-CC-BY-4.0`, `NOTICE`). Anthropic 디렉터리는 Verified가 아닌 게시자에게서 Markdown·텍스트·JSON·YAML·이미지 파일만 받기 때문에 `.txt`를 붙였습니다. 라이선스 내용과 튜터는 그대로입니다.
 
