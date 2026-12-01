@@ -1,6 +1,6 @@
 # Claude 앱 사실 정리 (도움말 문서 확인본)
 
-마지막 확인: 2026-11 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
+마지막 확인: 2026-12-01 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
 - 앱은 자주 바뀐다. 학습자 화면과 다르면 학습자 화면과 최신 도움말이 우선이다.
 - 설정 화면은 **새 레이아웃**과 **이전 레이아웃**이 함께 쓰이고 있다. 아래에 경로가 두 개 있으면 둘 다 안내한다.
 - Team·Enterprise 플랜은 조직 관리자가 기능을 끄거나 켤 수 있다.
@@ -51,6 +51,7 @@
 - 같은 문서를 프로젝트에 올려 두고 반복해서 쓰면 사용 한도를 덜 쓴다(캐싱).
 - Team·Enterprise는 공개 범위(비공개 또는 조직 공유)를 고를 수 있다.
 - 새 버전의 프로젝트(베타)가 단계적으로 배포 중이다. 화면이 다르면 도움말을 확인한다.
+- Team·Enterprise 플랜에서는 새 버전의 프로젝트가 공개 베타다. 조직 소유자(Owner·Primary Owner)가 조직 설정 > 프로젝트(Organization settings > Projects)에서 켠다. Team 플랜은 2026년 12월 9일부터 기본으로 켜지기 시작하고, 그 전에 소유자가 "Keep disabled"를 고르면 꺼 둘 수 있다. Enterprise 플랜은 베타 기간에 소유자가 켜기 전까지 꺼져 있다. 기존 프로젝트는 그대로 남고, 새 버전으로 바꾸는 것은 선택이다. (출처: https://support.claude.com/en/articles/18672918, 2026-12 확인)
 
 ## 나에게 맞추기: 지침 · 메모리 · 이전 채팅 검색 · 시크릿 채팅
 출처: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features, https://support.claude.com/en/articles/11817273, https://support.claude.com/en/articles/12260368-use-incognito-chats

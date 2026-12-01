@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-01: New version of projects on Team and Enterprise (0.4.4)
+- The tutor now knows that the new version of projects is in public beta on Team and Enterprise plans: an organization Owner turns it on in Organization settings > Projects, it starts turning on by default for Team plans on December 9, 2026 unless an Owner picks "Keep disabled", and Enterprise keeps it off until an Owner turns it on.
+
 ### 2026-11-26: License file names changed for the directory (0.4.3)
 - The license files are now `LICENSE-CC-BY-4.0.txt` and `NOTICE.txt` (they were `LICENSE-CC-BY-4.0` and `NOTICE`). The Anthropic directory only accepts Markdown, text, JSON, YAML and image files from publishers that are not Verified, so the files needed a `.txt` ending. The license terms and the tutor are the same.
 
