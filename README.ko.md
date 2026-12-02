@@ -81,6 +81,9 @@ dist/
 
 ## 업데이트 내역
 
+### 2026-12-02: Apple Watch에서 음성 대화 (0.4.5)
+- 음성 모드 레슨에 Claude for Apple Watch를 추가했습니다: watchOS 26 이상과 최신 Claude iOS 앱이 설치된 짝지은 iPhone이 필요하고, 모든 요금제에서 쓸 수 있지만 Enterprise는 소유자가 켜기 전까지 꺼져 있습니다.
+
 ### 2026-12-01: Team·Enterprise의 새 버전 프로젝트 (0.4.4)
 - Team·Enterprise 플랜에서 새 버전의 프로젝트가 공개 베타라는 내용을 반영했습니다. 조직 소유자가 조직 설정 > 프로젝트에서 켜고, Team 플랜은 소유자가 "Keep disabled"를 고르지 않으면 2026년 12월 9일부터 기본으로 켜지기 시작하며, Enterprise는 소유자가 켜기 전까지 꺼져 있습니다.
 

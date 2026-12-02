@@ -1,6 +1,6 @@
 # Claude 앱 사실 정리 (도움말 문서 확인본)
 
-마지막 확인: 2026-12-01 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
+마지막 확인: 2026-12-02 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
 - 앱은 자주 바뀐다. 학습자 화면과 다르면 학습자 화면과 최신 도움말이 우선이다.
 - 설정 화면은 **새 레이아웃**과 **이전 레이아웃**이 함께 쓰이고 있다. 아래에 경로가 두 개 있으면 둘 다 안내한다.
 - Team·Enterprise 플랜은 조직 관리자가 기능을 끄거나 켤 수 있다.
@@ -77,6 +77,7 @@
 - 웹·데스크톱: 채팅 창 오른쪽 아래 음파 아이콘 → 말하기 → 끝낼 때 "중지".
 - 모바일: 입력창의 마이크 옆 음파 아이콘 → 목소리 선택 → 말하기.
 - 음성 언어는 화면 언어와 따로 설정한다: 설정 > 기능 > 음성 > 말하는 언어(없으면 설정 > 일반 > 음성 > 언어). (출처: https://support.claude.com/en/articles/10769299)
+- Apple Watch(2026-12-01 추가): 손목에서 Claude와 음성으로 대화하거나 최근 대화를 이어 갈 수 있다. watchOS 26 이상, 최신 Claude iOS 앱이 설치된 짝지은 iPhone이 필요하다. 모든 요금제에서 쓸 수 있지만 Enterprise는 처음에 꺼져 있고 소유자가 켠다. Claude for Intune이나 HIPAA·고객 관리 암호화 키를 쓰는 조직 등에서는 쓸 수 없다. 시작: iPhone에서 Claude 앱 업데이트·로그인 → (없으면) iPhone의 Watch 앱에서 Claude 설치 → iPhone 가까이에서 워치의 Claude 열기(자동 로그인) → "New session"이나 최근 대화 고르고 말하기. 워치에서는 캘린더·미리 알림을 만들거나 바꿀 수 없다. (출처: https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch)
 
 ## 커넥터
 출처: https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities, https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork, https://support.claude.com/en/articles/14730684-how-claude-suggests-connected-apps

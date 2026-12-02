@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-02: Voice conversations on Apple Watch (0.4.5)
+- The voice mode lesson now covers Claude for Apple Watch: it needs watchOS 26 or later and a paired iPhone with the latest Claude iOS app, and it is on all plans, though Enterprise keeps it off until an Owner turns it on.
+
 ### 2026-12-01: New version of projects on Team and Enterprise (0.4.4)
 - The tutor now knows that the new version of projects is in public beta on Team and Enterprise plans: an organization Owner turns it on in Organization settings > Projects, it starts turning on by default for Team plans on December 9, 2026 unless an Owner picks "Keep disabled", and Enterprise keeps it off until an Owner turns it on.
 
