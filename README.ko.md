@@ -81,6 +81,9 @@ dist/
 
 ## 업데이트 내역
 
+### 2026-12-10: 아티팩트 탐색(Explore) (0.4.6)
+- 아티팩트 레슨에 탐색(Explore, 베타, 웹·데스크톱)을 추가했습니다: 다른 사람이 만든 아티팩트를 둘러보고 "Make your own"으로 나만 보는 사본을 만들어 Claude와 대화하며 고칠 수 있습니다. 사이드바나 claude.ai/explore에서 엽니다. 조직 탭(Your org)과 Explore에 공유하기는 Team·Enterprise 전용이며, Team은 기본으로 켜져 있고 Enterprise는 소유자가 켜기 전까지 꺼져 있습니다.
+
 ### 2026-12-02: Apple Watch에서 음성 대화 (0.4.5)
 - 음성 모드 레슨에 Claude for Apple Watch를 추가했습니다: watchOS 26 이상과 최신 Claude iOS 앱이 설치된 짝지은 iPhone이 필요하고, 모든 요금제에서 쓸 수 있지만 Enterprise는 소유자가 켜기 전까지 꺼져 있습니다.
 

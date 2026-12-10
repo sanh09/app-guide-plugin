@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-10: Explore for artifacts (0.4.6)
+- The artifacts lesson now covers Explore (beta, web and desktop): browse artifacts others made and use "Make your own" to get a private copy you can change by chatting with Claude. Find it in the sidebar or at claude.ai/explore. The Your org tab and sharing to Explore are for Team and Enterprise; Team has it on by default, and Enterprise keeps it off until an Owner turns it on.
+
 ### 2026-12-02: Voice conversations on Apple Watch (0.4.5)
 - The voice mode lesson now covers Claude for Apple Watch: it needs watchOS 26 or later and a paired iPhone with the latest Claude iOS app, and it is on all plans, though Enterprise keeps it off until an Owner turns it on.
 
