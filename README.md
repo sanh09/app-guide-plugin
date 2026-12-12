@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-12: Sharing artifacts and accepting invites (0.4.7)
+- The artifacts lesson now covers how sharing works: artifacts start private, "Anyone with the link" is on all plans (on Free only for docs, slides and sheets, after 30 days), and email invites (beta) are on Pro, Max, Ultra, Team and Enterprise. An invite from a Pro, Max or Ultra user can now be accepted with an existing Claude account that uses a different email address; on Team and Enterprise the invitee must sign in with the invited address. Sharing settings can't be changed in the iOS or Android apps.
+
 ### 2026-12-10: Explore for artifacts (0.4.6)
 - The artifacts lesson now covers Explore (beta, web and desktop): browse artifacts others made and use "Make your own" to get a private copy you can change by chatting with Claude. Find it in the sidebar or at claude.ai/explore. The Your org tab and sharing to Explore are for Team and Enterprise; Team has it on by default, and Enterprise keeps it off until an Owner turns it on.
 

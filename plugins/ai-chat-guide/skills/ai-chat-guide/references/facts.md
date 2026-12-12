@@ -1,6 +1,6 @@
 # Claude 앱 사실 정리 (도움말 문서 확인본)
 
-마지막 확인: 2026-12-10 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
+마지막 확인: 2026-12-12 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
 - 앱은 자주 바뀐다. 학습자 화면과 다르면 학습자 화면과 최신 도움말이 우선이다.
 - 설정 화면은 **새 레이아웃**과 **이전 레이아웃**이 함께 쓰이고 있다. 아래에 경로가 두 개 있으면 둘 다 안내한다.
 - Team·Enterprise 플랜은 조직 관리자가 기능을 끄거나 켤 수 있다.
@@ -64,11 +64,12 @@
 - 메모리와 이전 채팅 검색 기능의 제공 범위는 요금제와 배포 상황에 따라 다르다. 설정에 없으면 도움말을 확인하게 한다.
 
 ## 아티팩트와 파일 만들기
-출처: https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them, https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts
+출처: https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them, https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude, https://support.claude.com/en/articles/18944521-use-explore-to-find-and-make-your-own-artifacts, https://support.claude.com/en/articles/9547008-share-artifacts
 - 아티팩트 = Claude가 만들어 주는, 남에게 보여 줄 만한 결과물(문서, 발표 자료, 디자인, 대시보드, 작은 도구 등). 대화 옆에 열리고, 고치고, 다시 열고, 공유할 수 있다. 템플릿은 "아티팩트(Artifacts)" 탭에서 시작할 수 있다.
 - 아티팩트를 쓰려면 "클라우드 코드 실행 및 파일 생성"(새 레이아웃 이름: "Create and edit files")을 켜야 한다. 위치: 설정 > 기능(Capabilities)(Free·Pro·Max·Ultra) 또는 조직 설정 > 기능(Team·Enterprise).
 - 템플릿으로 만든 문서는 Word, PDF, Markdown, Google Docs로, 발표 자료는 PowerPoint, PDF, Google Slides로 내보낼 수 있다("Export").
 - 공유한 아티팩트를 다른 사람이 쓰면 사용량은 각자의 한도에서 차감된다.
+- 아티팩트 공유: 처음에는 나만 볼 수 있고, 공유해야 다른 사람이 본다. "링크가 있는 누구나(Anyone with the link)"는 모든 요금제에서 쓸 수 있다(Free는 문서·발표 자료·표만, 가입 30일 이후). 이메일 초대(베타)는 Pro·Max·Ultra·Team·Enterprise에서 쓸 수 있고 초대 하나는 한 사람만 수락한다. Pro·Max·Ultra 사용자의 초대는 받는 사람이 초대받은 주소와 다른 이메일의 기존 Claude 계정으로도 수락할 수 있고(회사 도메인 제한은 그대로 적용), Team·Enterprise는 초대받은 주소로 로그인해야 한다. 권한은 보기(Viewer)·댓글(Commenter)·편집(Editor) 등이 있다. 공유 설정은 iOS·Android 앱에서는 바꿀 수 없고 웹·데스크톱에서 바꾼다.
 - 탐색(Explore, 베타, 웹·데스크톱): 다른 사람이 만든 아티팩트를 둘러보고 열어 쓰거나 "Make your own"(또는 "Duplicate")로 내 사본을 만들어 Claude와 대화하며 고칠 수 있다. 사본은 나만 보고 원본은 만든 사람에게 그대로 남는다. 위치: 사이드바(또는 More)의 "Explore", 또는 claude.ai/explore. 모바일 앱에서는 쓸 수 없다. Anthropic이 고른 공개 모음(Everyone)은 누구나 볼 수 있고, 조직 탭(Your org)과 Explore에 공유하기는 Team·Enterprise 전용이다. 조직 탭은 Team은 기본으로 켜져 있고 Enterprise는 소유자가 조직 설정 > 아티팩트에서 켜야 한다.
 - 파일 만들기: Excel(.xlsx), PowerPoint(.pptx), Word(.docx), PDF를 대화에서 바로 만들어 내려받거나 Google Drive에 저장할 수 있다. CSV 같은 데이터를 올려 분석하고 차트를 만들 수도 있다.
 
