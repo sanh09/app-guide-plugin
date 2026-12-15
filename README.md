@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-15: Moving chats into projects (0.4.8)
+- The projects lesson now covers moving your own chats into a project in the new version of projects (beta, rolling out on Pro, Max and Ultra): open the chat's menu, choose "Move to project", pick a project and confirm. The chat continues inside that project, and the move can't be undone or redone to another project.
+
 ### 2026-12-12: Sharing artifacts and accepting invites (0.4.7)
 - The artifacts lesson now covers how sharing works: artifacts start private, "Anyone with the link" is on all plans (on Free only for docs, slides and sheets, after 30 days), and email invites (beta) are on Pro, Max, Ultra, Team and Enterprise. An invite from a Pro, Max or Ultra user can now be accepted with an existing Claude account that uses a different email address; on Team and Enterprise the invitee must sign in with the invited address. Sharing settings can't be changed in the iOS or Android apps.
 
