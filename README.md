@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-16: Install steps kept only in this README (0.4.9)
+- The Anthropic directory's automatic check now refuses install steps inside the plugin folder. The plugin's own README no longer has an install section and points here instead. The tutor's content is unchanged.
+
 ### 2026-12-15: Moving chats into projects (0.4.8)
 - The projects lesson now covers moving your own chats into a project in the new version of projects (beta, rolling out on Pro, Max and Ultra): open the chat's menu, choose "Move to project", pick a project and confirm. The chat continues inside that project, and the move can't be undone or redone to another project.
 
