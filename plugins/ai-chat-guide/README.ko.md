@@ -29,10 +29,6 @@ Claude 웹·데스크톱 앱을 첫 대화부터 커넥터·스킬까지 단계�
 
 메뉴 경로·명령어·설정은 공식 문서로 확인해 `skills/ai-chat-guide/references/facts.md`에 정리했습니다. 퀴즈 정답은 별도 파일에 두고 채점할 때만 읽으므로, 답하기 전에 보이지 않습니다.
 
-## 설치
-
-Claude 웹 또는 데스크톱 앱에서 **사용자 정의(Customize)** → **플러그인(Plugins)** → **추가(Add)** → **마켓플레이스 추가(Add marketplace)** → **저장소에서 추가(Add from a repository)**로 `sanh09/app-guide-plugin`을 입력한 뒤 `appguide-tutor`를 추가하세요. 이 플러그인에는 스킬 `ai-chat-guide`가 들어 있습니다.
-
 ## 플러그인이 하는 일
 
 - 스킬 하나(지침과 참고 파일)만 추가합니다. 훅, MCP 서버, 스크립트는 없고, 데이터를 어디로도 보내지 않습니다.
@@ -40,6 +36,6 @@ Claude 웹 또는 데스크톱 앱에서 **사용자 정의(Customize)** → **�
 
 ## 출처와 라이선스
 
-소스, 업데이트 내역, 다른 과정: https://github.com/sanh09/app-guide-plugin
+소스, 추가 방법, 업데이트 내역, 다른 과정: https://github.com/sanh09/app-guide-plugin
 
 라이선스: 코드(스크립트·JSON 파일)는 MIT([LICENSE](LICENSE)), 내용(스킬 문서·레슨·퀴즈)은 CC BY 4.0([LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt))입니다. 자세한 범위와 출처 표시 방법은 [NOTICE.txt](NOTICE.txt)를 보세요.

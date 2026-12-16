@@ -29,10 +29,6 @@ Start a conversation and say what you want to learn, for example:
 
 Menu paths, commands, and settings are checked against the official documentation and kept in `skills/ai-chat-guide/references/facts.md`. Quiz answers are kept in a separate file and read only when grading, so they are not shown before you answer.
 
-## Install
-
-In the Claude web or desktop app: **Customize** → **Plugins** → **Add** → **Add marketplace** → **Add from a repository**, enter `sanh09/app-guide-plugin`, then add `appguide-tutor`. The plugin contains one skill, `ai-chat-guide`.
-
 ## What it does
 
 - It adds one skill: instructions and reference files. It has no hooks, MCP servers, or scripts, and it sends no data anywhere.
@@ -40,6 +36,6 @@ In the Claude web or desktop app: **Customize** → **Plugins** → **Add** → 
 
 ## Source and license
 
-Source, release notes, and other courses: https://github.com/sanh09/app-guide-plugin
+Source, setup steps, release notes, and other courses: https://github.com/sanh09/app-guide-plugin
 
 License: code (scripts and JSON files) under MIT, see [LICENSE](LICENSE); content (skill text, lessons, quizzes) under CC BY 4.0, see [LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt). Details and how to give credit: [NOTICE.txt](NOTICE.txt).
