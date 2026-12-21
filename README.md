@@ -60,12 +60,14 @@ If you added it as a plugin, you can also call it directly with `/appguide-tutor
 plugins/ai-chat-guide/
   .claude-plugin/plugin.json               plugin definition
   README.md, README.ko.md
-  LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt      licenses (code MIT, content CC BY 4.0)
+  LICENSE, NOTICE.txt                      licenses (code MIT, content CC BY 4.0; CC BY full text at the root)
   skills/ai-chat-guide/
     SKILL.md                               tutor rules
     references/curriculum.md               lessons 1–12, exercises, quiz bank
     references/quiz-answers.md             quiz answer key (read only when grading)
     references/facts.md                    menu paths and features checked against the help center
+SOURCES.md                                 full source addresses for facts.md
+LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt license files (also added to every zip)
 dist/
   ai-chat-guide-skill.zip               for skill upload
   ai-chat-guide-plugin.zip              for plugin upload
@@ -79,6 +81,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 - Claude Code courses inside Claude Code: https://github.com/sanh09/code-guide-protocol
 
 ## Release notes
+
+### 2026-12-21: No web addresses inside the plugin folder (0.4.11)
+- Once a plugin is live in the Anthropic directory, an update that changes text is refused automatically if the plugin folder has web addresses. The tutor's reference notes now name sources by help-center article number, and the full addresses moved to [SOURCES.md](SOURCES.md) in this repository. The CC BY 4.0 full text stays at the repository root and in the zip files, not in the plugin folder. What the tutor teaches is unchanged, so daily fact updates can go live without manual review.
 
 ### 2026-12-21: Sending and saving files through connectors (0.4.10)
 - The connectors lesson's facts now cover file transfers (generally available since 2026-12-18): Claude can send a file to a connected app or save a file the app offers, for directory connectors whose developers added file support (not custom connectors). Claude asks before the first file for each app. Available on Pro, Max and Ultra; on Free in chats only and still rolling out; on Team and Enterprise after an Owner turns it on under Organization settings > Connectors > File transfers. Not available in incognito chats or the new version of projects (beta).

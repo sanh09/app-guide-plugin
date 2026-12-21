@@ -61,12 +61,14 @@ Claude **웹(claude.ai)·데스크톱 앱**을 처음 쓰는 분부터 기능을
 plugins/ai-chat-guide/
   .claude-plugin/plugin.json               플러그인 정의
   README.md, README.ko.md
-  LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt      라이선스 (코드 MIT, 내용 CC BY 4.0)
+  LICENSE, NOTICE.txt                      라이선스 (코드 MIT, 내용 CC BY 4.0, CC BY 전문은 맨 위)
   skills/ai-chat-guide/
     SKILL.md                               튜터 규칙
     references/curriculum.md               레슨 1~12, 실습, 퀴즈 문제 은행
     references/quiz-answers.md             퀴즈 정답표 (채점할 때만 읽음)
     references/facts.md                    도움말 문서로 확인한 메뉴 경로·기능 정리
+SOURCES.md                                 facts.md 출처의 전체 주소
+LICENSE, LICENSE-CC-BY-4.0.txt, NOTICE.txt 라이선스 파일 (모든 zip에도 들어감)
 dist/
   ai-chat-guide-skill.zip               스킬 업로드용
   ai-chat-guide-plugin.zip              플러그인 업로드용
@@ -80,6 +82,9 @@ dist/
 - Claude Code 안에서 배우는 Claude Code 과정: https://github.com/sanh09/code-guide-protocol
 
 ## 업데이트 내역
+
+### 2026-12-21: 플러그인 폴더에서 웹 주소 제거 (0.4.11)
+- Anthropic 디렉터리에 게시된 뒤에는 플러그인 폴더에 웹 주소가 있으면 글을 바꾼 업데이트가 자동으로 거절됩니다. 그래서 사실 정리의 출처를 도움말 문서 번호로 적고, 전체 주소는 이 저장소의 [SOURCES.md](SOURCES.md)로 옮겼습니다. CC BY 4.0 전문은 플러그인 폴더가 아니라 저장소 맨 위와 zip 파일에 둡니다. 가르치는 내용은 그대로이고, 매일 사실 업데이트가 사람 검토 없이 게시될 수 있습니다.
 
 ### 2026-12-21: 커넥터로 파일 보내고 가져오기 (0.4.10)
 - 커넥터 레슨의 사실 정리에 파일 전송(2026-12-18 정식 기능)을 추가했습니다: 커넥터 디렉터리에 있고 개발자가 파일 기능을 넣은 앱(사용자 지정 커넥터 제외)에 Claude가 파일을 보내거나 앱의 파일을 가져올 수 있습니다. 앱마다 처음 보내는 파일은 Claude가 먼저 묻습니다. Pro·Max·Ultra에서 쓸 수 있고, Free는 채팅에서만 되며 아직 배포 중이고, Team·Enterprise는 소유자가 조직 설정 > 커넥터 > 파일 전송(File transfers)에서 켜야 합니다. 시크릿 채팅과 새 버전의 프로젝트(베타)에서는 쓸 수 없습니다.
