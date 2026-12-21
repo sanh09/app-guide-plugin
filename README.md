@@ -80,6 +80,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-21: Sending and saving files through connectors (0.4.10)
+- The connectors lesson's facts now cover file transfers (generally available since 2026-12-18): Claude can send a file to a connected app or save a file the app offers, for directory connectors whose developers added file support (not custom connectors). Claude asks before the first file for each app. Available on Pro, Max and Ultra; on Free in chats only and still rolling out; on Team and Enterprise after an Owner turns it on under Organization settings > Connectors > File transfers. Not available in incognito chats or the new version of projects (beta).
+
 ### 2026-12-16: Install steps kept only in this README (0.4.9)
 - The Anthropic directory's automatic check now refuses install steps inside the plugin folder. The plugin's own README no longer has an install section and points here instead. The tutor's content is unchanged.
 
