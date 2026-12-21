@@ -36,6 +36,6 @@ Claude 웹·데스크톱 앱을 첫 대화부터 커넥터·스킬까지 단계�
 
 ## 출처와 라이선스
 
-소스, 추가 방법, 업데이트 내역, 다른 과정: https://github.com/sanh09/app-guide-plugin
+소스, 추가 방법, 업데이트 내역, 다른 과정: GitHub의 `sanh09/app-guide-plugin` 저장소(이 플러그인의 홈페이지 링크).
 
-라이선스: 코드(스크립트·JSON 파일)는 MIT([LICENSE](LICENSE)), 내용(스킬 문서·레슨·퀴즈)은 CC BY 4.0([LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt))입니다. 자세한 범위와 출처 표시 방법은 [NOTICE.txt](NOTICE.txt)를 보세요.
+라이선스: 코드(스크립트·JSON 파일)는 MIT([LICENSE](LICENSE)), 내용(스킬 문서·레슨·퀴즈)은 CC BY 4.0(전문은 저장소 맨 위와 zip 파일의 `LICENSE-CC-BY-4.0.txt`)입니다. 자세한 범위와 출처 표시 방법은 [NOTICE.txt](NOTICE.txt)를 보세요.
