@@ -1,6 +1,6 @@
 # Claude 앱 사실 정리 (도움말 문서 확인본)
 
-마지막 확인: 2026-12-15 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
+마지막 확인: 2026-12-21 · 도움말 센터: https://support.claude.com (한국어: https://support.claude.com/ko)
 - 앱은 자주 바뀐다. 학습자 화면과 다르면 학습자 화면과 최신 도움말이 우선이다.
 - 설정 화면은 **새 레이아웃**과 **이전 레이아웃**이 함께 쓰이고 있다. 아래에 경로가 두 개 있으면 둘 다 안내한다.
 - Team·Enterprise 플랜은 조직 관리자가 기능을 끄거나 켤 수 있다.
@@ -92,6 +92,7 @@
 - 연결 해제: 사용자 정의 > 커넥터에서 해제하면 바로 접근이 멈춘다.
 - 사용자 지정 커넥터(원격 MCP 서버 URL): 모든 요금제에서 쓸 수 있으며, Free는 1개까지다. 데스크톱 확장(내 컴퓨터의 파일·프로그램용)은 데스크톱 앱에서만 쓸 수 있다. (출처: https://support.claude.com/en/articles/11175166, https://support.claude.com/en/articles/11725091)
 - Team·Enterprise는 관리자가 조직 설정에서 커넥터를 먼저 허용해야 할 수 있다.
+- 커넥터로 파일 주고받기(정식 기능, 2026-12-18): "이 발표 자료를 내 Receipts 폴더에 넣어 줘"처럼 Claude에게 파일을 연결한 앱으로 보내게 하거나, "Finance 폴더의 3분기 보고서 가져와 줘"처럼 앱의 파일을 채팅으로 가져오게 할 수 있다. 커넥터 디렉터리에 있고 개발자가 파일 기능을 넣은 앱만 되며, 내가 직접 추가한 사용자 지정 커넥터는 안 된다. 앱마다 처음 보내는 파일(대개 처음 가져오는 파일도)은 Claude가 먼저 묻는다. Pro·Max·Ultra는 쓸 수 있고, Free는 채팅에서만 되며 아직 모든 계정에 배포되지 않았고, Team·Enterprise는 소유자가 조직 설정 > 커넥터의 파일 전송(File transfers)에서 켜야 한다. 시크릿 채팅과 새 버전의 프로젝트(베타)에서는 쓸 수 없다. 폴더는 보낼 수 없고, 한도는 도움말로 안내한다. 가져온 파일에 Claude를 속이려는 글이 들어 있을 수 있으니 믿을 수 있는 앱만 연결한다. (출처: https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them, https://claude.com/changelog/files-now-work-with-connectors)
 
 ## 스킬과 플러그인
 출처: https://support.claude.com/en/articles/12512180-use-skills-in-claude, https://support.claude.com/en/articles/12512198-how-to-create-custom-skills, https://support.claude.com/en/articles/13837440-use-plugins-in-claude
