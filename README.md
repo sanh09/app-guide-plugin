@@ -82,6 +82,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-22: No file names that look like web addresses (0.4.14)
+- 0.4.13 was refused for the same reason. The only new address-like text since the live 0.4.9 was the file name `SOURCES.md` (`.md` is also a web domain ending), so the plugin now calls it "the source list file (SOURCES)". Nothing changes in the tutor.
+
 ### 2026-12-22: No new source names in the plugin (0.4.13)
 - The directory refused 0.4.12 with "Names a new web address": an update may not name a source that the live version (0.4.9) does not have. The file-transfer fact in the connectors lesson now points to the connectors section of [SOURCES.md](SOURCES.md) instead of naming the new help article and changelog post. The fact itself is unchanged.
 
