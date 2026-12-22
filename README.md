@@ -82,6 +82,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-22: No links in the plugin manifest (0.4.12)
+- The directory still refused the 0.4.11 update because `plugin.json` had `homepage` and `repository` links and the plugin README mentioned the homepage. Both fields are removed; the repository name stays in the README. Nothing changes in the tutor.
+
 ### 2026-12-21: No web addresses inside the plugin folder (0.4.11)
 - Once a plugin is live in the Anthropic directory, an update that changes text is refused automatically if the plugin folder has web addresses. The tutor's reference notes now name sources by help-center article number, and the full addresses moved to [SOURCES.md](SOURCES.md) in this repository. The CC BY 4.0 full text stays at the repository root and in the zip files, not in the plugin folder. What the tutor teaches is unchanged, so daily fact updates can go live without manual review.
 

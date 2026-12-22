@@ -36,6 +36,6 @@ Menu paths, commands, and settings are checked against the official documentatio
 
 ## Source and license
 
-Source, setup steps, release notes, and other courses: the `sanh09/app-guide-plugin` repository on GitHub (linked as this plugin's homepage).
+Source, setup steps, release notes, and other courses: the `sanh09/app-guide-plugin` repository on GitHub.
 
 License: code (scripts and JSON files) under MIT, see [LICENSE](LICENSE); content (skill text, lessons, quizzes) under CC BY 4.0, the full text is `LICENSE-CC-BY-4.0.txt` at the repository root and in the zip files. Details and how to give credit: [NOTICE.txt](NOTICE.txt).
