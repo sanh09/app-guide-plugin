@@ -82,6 +82,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-22: No new source names in the plugin (0.4.13)
+- The directory refused 0.4.12 with "Names a new web address": an update may not name a source that the live version (0.4.9) does not have. The file-transfer fact in the connectors lesson now points to the connectors section of [SOURCES.md](SOURCES.md) instead of naming the new help article and changelog post. The fact itself is unchanged.
+
 ### 2026-12-22: No links in the plugin manifest (0.4.12)
 - The directory still refused the 0.4.11 update because `plugin.json` had `homepage` and `repository` links and the plugin README mentioned the homepage. Both fields are removed; the repository name stays in the README. Nothing changes in the tutor.
 
