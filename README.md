@@ -82,6 +82,9 @@ After editing, raise `version` in `plugin.json` and rebuild the archives in `dis
 
 ## Release notes
 
+### 2026-12-23: Projects can message each other (0.4.15)
+- Projects lesson facts: in the new version of Projects (beta, Pro, Max, Ultra), Claude in one project can message your other projects. The first message asks Allow once, Always allow, or Deny; replies come back to the sending chat; it can be turned off in the project settings. Checked against the Claude Code docs page on projects and the Claude changelog of 2026-12-22.
+
 ### 2026-12-22: No file names that look like web addresses (0.4.14)
 - 0.4.13 was refused for the same reason. The only new address-like text since the live 0.4.9 was the file name `SOURCES.md` (`.md` is also a web domain ending), so the plugin now calls it "the source list file (SOURCES)". Nothing changes in the tutor.
 

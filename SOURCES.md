@@ -30,6 +30,7 @@
 - 도움말 9519177: https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
 - Claude 변경 내역 "Move chats into projects": https://claude.com/changelog/move-chats-into-projects
 - Claude Code 문서 "claude-projects": https://code.claude.com/docs/en/claude-projects
+- Claude 변경 내역 "Projects can now message each other"(프로젝트 간 메시지, 2026-12-22): https://claude.com/changelog/projects-can-message-each-other
 - 도움말 18672918: https://support.claude.com/en/articles/18672918
 
 ## 나에게 맞추기: 지침 · 메모리 · 이전 채팅 검색 · 시크릿 채팅
